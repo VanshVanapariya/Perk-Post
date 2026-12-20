@@ -1,8 +1,6 @@
 # PerkPost
 
-A modern, responsive mini social post web application built with **React + Vite**, **Node.js + Express**, and **MongoDB + Mongoose** (strictly **two collections**: `users` and `posts`).
-
-Inspired by the simplicity of TaskPlanet's social feed, PerkPost delivers an original, minimal UI with full **light/dark mode** support, real-time engagement, rewards, and persistent media uploads via **Cloudinary**.
+A modern, responsive mini social post web application built with **React + Vite**, **Node.js + Express**, and **MongoDB + Mongoose** 
 
 ---
 
@@ -151,11 +149,12 @@ npm run dev            # Runs on http://localhost:5173 (proxies /api -> localhos
 - **Build Command:** `npm run build`
 - **Output Directory:** `dist`
 - **Environment Variables:**
-  - `VITE_API_URL=https://<your-render-backend>.onrender.com/api`
+  - `VITE_API_URL=https://perk-post.onrender.com/api`
 - SPA routing rewrites are preconfigured via `frontend/vercel.json` (Vercel) and `frontend/public/_redirects` (Netlify).
 
 ---
 
 ## Live Links
-- **Frontend:** _Add deployed URL here_
-- **Backend:** _Add deployed URL here_
+- **Frontend:** https://perk-post.vercel.app
+- **Backend:** https://perk-post.onrender.com
+# Perk-Post
