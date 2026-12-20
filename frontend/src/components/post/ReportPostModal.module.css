@@ -1,0 +1,84 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.prompt {
+  text-align: center;
+  font-size: 14.5px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.reasonList {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.reasonRow {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 10px;
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color var(--ease-fast);
+}
+
+.reasonRow:hover {
+  background: var(--bg-subtle);
+}
+
+.reasonSelected {
+  background: var(--accent-soft);
+}
+
+.radioOuter {
+  width: 20px;
+  height: 20px;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--border-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: border-color var(--ease-fast);
+}
+
+.radioOuterActive {
+  border-color: var(--accent-primary);
+}
+
+.radioInner {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-primary);
+}
+
+.submitBtn {
+  height: 46px;
+  width: 100%;
+  border-radius: var(--radius-md);
+  background: var(--accent-primary);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  transition: background-color var(--ease-fast);
+}
+
+.submitBtn:hover:not(:disabled) {
+  background: var(--accent-primary-hover);
+}
+
+.submitBtn:disabled {
+  background: var(--bg-hover);
+  color: var(--text-muted);
+  cursor: not-allowed;
+}

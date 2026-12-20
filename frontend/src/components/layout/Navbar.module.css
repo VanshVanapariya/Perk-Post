@@ -1,0 +1,357 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 500;
+  height: var(--header-height);
+  background: var(--bg-surface-elevated);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-light);
+  transition: background-color var(--ease-fast), border-color var(--ease-fast);
+}
+
+.inner {
+  max-width: 1080px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.leftGroup {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-width: 0;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  flex-shrink: 0;
+}
+
+.brandMark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #1d6bff 0%, #3b82f6 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(29, 107, 255, 0.28);
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.navLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: background-color var(--ease-fast), color var(--ease-fast);
+}
+
+.navLink:hover {
+  background-color: var(--bg-subtle);
+  color: var(--text-primary);
+}
+
+.navLinkActive {
+  background-color: var(--accent-soft);
+  color: var(--accent-primary);
+}
+
+.rightArea {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* Points Pill (inspired by reference screenshot) */
+.pointsPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  background: var(--points-bg);
+  border: 1px solid var(--points-border);
+  color: var(--points-text);
+  font-size: 13.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  box-shadow: var(--shadow-xs);
+  transition: transform var(--ease-fast), box-shadow var(--ease-fast);
+}
+
+.pointsPill:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-card);
+}
+
+.starIcon {
+  color: var(--points-star);
+  flex-shrink: 0;
+}
+
+/* Wallet Pill (soft green pill) */
+.walletPill {
+  display: inline-flex;
+  align-items: center;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  background: var(--wallet-bg);
+  border: 1px solid var(--wallet-border);
+  color: var(--wallet-text);
+  font-size: 13.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  transition: transform var(--ease-fast), filter var(--ease-fast);
+}
+
+.walletPill:hover {
+  transform: translateY(-1px);
+  filter: brightness(0.97);
+}
+
+/* Theme Toggle Icon Button */
+.themeBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-pill);
+  color: var(--accent-primary);
+  transition: background-color var(--ease-fast), transform var(--ease-fast);
+}
+
+.themeBtn:hover {
+  background-color: var(--accent-soft);
+}
+
+.themeBtn:active {
+  transform: scale(0.94);
+}
+
+/* Circular Avatar-Only Trigger */
+.avatarMenuWrap {
+  position: relative;
+}
+
+.avatarBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--border-default);
+  background: var(--bg-surface);
+  transition: border-color var(--ease-fast), transform var(--ease-fast);
+}
+
+.avatarBtn:hover {
+  border-color: var(--accent-primary);
+}
+
+.avatarBtn:active {
+  transform: scale(0.95);
+}
+
+/* Dropdown menu when clicking avatar (clean divided card matching reference) */
+.dropdown {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  width: 280px;
+  max-width: calc(100vw - 24px);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-modal);
+  padding: 6px 0;
+  z-index: 600;
+  overflow: hidden;
+  animation: dropIn var(--ease-fast);
+}
+
+.menuItem {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 18px;
+  font-size: 14.5px;
+  font-weight: 500;
+  color: var(--text-primary);
+  text-align: left;
+  border-bottom: 1px solid var(--border-light);
+  transition: background-color var(--ease-fast), color var(--ease-fast);
+}
+
+.menuItem:last-child {
+  border-bottom: none;
+}
+
+.menuItem:hover:not(:disabled) {
+  background: var(--bg-subtle);
+}
+
+.menuLeft {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.menuIcon {
+  color: var(--text-primary);
+  flex-shrink: 0;
+}
+
+.menuAccent {
+  color: #f97316;
+}
+
+.menuAccent .menuIcon {
+  color: #f97316;
+}
+
+.menuDanger {
+  color: var(--danger);
+}
+
+.menuDanger .menuIcon {
+  color: var(--danger);
+}
+
+.menuDanger:hover:not(:disabled) {
+  background: var(--danger-soft);
+}
+
+.badgesGroup {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.pointsBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 24px;
+  padding: 0 9px;
+  border-radius: 7px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 11.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.pointsBadgeStar {
+  color: #fde047;
+}
+
+.walletBadge {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 7px;
+  background: var(--wallet-bg);
+  color: var(--wallet-text);
+  font-size: 11.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.notifBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: var(--radius-pill);
+  background: #ef4444;
+  color: #ffffff;
+  font-size: 11.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.hiddenInput {
+  display: none;
+}
+
+@keyframes dropIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 767px) {
+  .header {
+    height: 56px;
+  }
+
+  .inner {
+    padding: 0 12px;
+    gap: 8px;
+  }
+
+  .navLinks {
+    display: none;
+  }
+
+  .brandText {
+    font-size: 17px;
+  }
+
+  .brandMark {
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+  }
+
+  .pointsPill,
+  .walletPill {
+    height: 30px;
+    padding: 0 9px;
+    font-size: 12.5px;
+  }
+
+  .themeBtn {
+    width: 32px;
+    height: 32px;
+  }
+}

@@ -1,0 +1,23 @@
+.shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--feed-max-width);
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+}
+
+.mainWide {
+  max-width: 1060px;
+}
+
+@media (max-width: 767px) {
+  .main {
+    padding: 14px 12px calc(var(--bottom-nav-height) + 28px);
+  }
+}

@@ -1,0 +1,153 @@
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 326px;
+  gap: 24px;
+  align-items: start;
+}
+
+.layoutSingle {
+  max-width: var(--feed-max-width);
+  margin: 0 auto;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.sidebarDesktop {
+  position: sticky;
+  top: calc(var(--header-height) + 20px);
+}
+
+.rewardsMobile {
+  display: none;
+}
+
+@media (max-width: 1039px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: var(--feed-max-width);
+    margin: 0 auto;
+  }
+
+  .sidebarDesktop {
+    display: none;
+  }
+
+  .rewardsMobile {
+    display: block;
+  }
+}
+
+.profileBanner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 20px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card);
+}
+
+.profileMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.profileTitle {
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.profileSub {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+}
+
+.controlsBar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.searchNotice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  padding: 0 4px;
+}
+
+.resetBtn {
+  color: var(--accent-primary);
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.resetBtn:hover {
+  text-decoration: underline;
+}
+
+.feedList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.stateCard {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-xl);
+  padding: 40px 24px;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.stateIcon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-pill);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-soft);
+  color: var(--accent-primary);
+}
+
+.errorIcon {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.stateTitle {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.stateText {
+  font-size: 14px;
+  color: var(--text-secondary);
+  max-width: 340px;
+  line-height: 1.5;
+}
+
+.loadMoreWrap {
+  display: flex;
+  justify-content: center;
+  padding: 6px 0 4px;
+}
